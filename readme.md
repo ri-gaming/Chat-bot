@@ -1,0 +1,1 @@
+Agenti AI is a simple yet smart web-based AI assistant built using HTML, CSS, and JavaScript. It provides an interactive chat interface where users can type prompts and get instant AI-like responses. The project focuses on clean UI, smooth animations, and responsive design without needing any backend or complex setup.
